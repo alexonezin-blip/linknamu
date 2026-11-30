@@ -1,11 +1,12 @@
 export type LinkItem = { id: string; title: string; description: string; url: string };
 
-// TODO: 보여 주기용 더미 값입니다. 실제 프로필·링크로 교체하세요.
 export const PROFILE = {
-  name: "김폴로",
-  bio: "세계 최강 바이브코더",
-  photo: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  photo: "/profile.png",
 };
+
+// TODO: 보여 주기용 더미 값입니다. 실제 링크로 교체하세요.
 
 export const LINKS: LinkItem[] = [
   { id: "github", title: "GitHub", description: "코드와 사이드 프로젝트", url: "https://github.com/" },

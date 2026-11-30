@@ -3,17 +3,19 @@ import { PROFILE } from "@/lib/links";
 
 export default function ProfileHeader() {
   return (
-    <section className="text-center" aria-label="프로필">
-      <Image
-        src={PROFILE.photo}
-        alt={`${PROFILE.name} 프로필 사진`}
-        width={224}
-        height={224}
-        priority
-        className="mx-auto mb-5 size-44 rounded-full sm:size-56 border-4 border-green-700 object-cover dark:border-green-400"
-      />
-      <h1 className="text-2xl">{PROFILE.name}</h1>
-      <p className="mt-1 text-green-800/80 dark:text-green-200/80">{PROFILE.bio}</p>
+    <section className="flex flex-col items-center text-center" aria-label="프로필">
+      <div className="rounded-full bg-linear-to-br from-white to-orange-100 p-1 shadow-[0_18px_40px_-12px_rgba(154,88,48,0.45)] dark:from-stone-700 dark:to-stone-900 dark:shadow-black/50">
+        <Image
+          src={PROFILE.photo}
+          alt={`${PROFILE.name} 프로필 사진`}
+          width={256}
+          height={256}
+          priority
+          className="size-28 rounded-full object-cover sm:size-32"
+        />
+      </div>
+      <h1 className="mt-6 text-2xl font-bold tracking-tight">{PROFILE.name}</h1>
+      <p className="mt-2 max-w-xs text-[15px] leading-relaxed text-stone-500 dark:text-stone-400">{PROFILE.bio}</p>
     </section>
   );
 }

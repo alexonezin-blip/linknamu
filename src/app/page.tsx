@@ -9,9 +9,9 @@ export default async function Home() {
   const counts = await getClickCounts();
 
   return (
-    <main className="mx-auto w-full max-w-md px-5 pt-12 sm:pt-16 pb-[max(2rem,env(safe-area-inset-bottom))]">
+    <main className="mx-auto w-full max-w-md px-6 pt-16 pb-[max(3rem,env(safe-area-inset-bottom))] sm:px-8 sm:pt-24">
       <ProfileHeader />
-      <ul className="mt-8 space-y-5" aria-label="링크 목록">
+      <ul className="mt-12 space-y-4" aria-label="링크 목록">
         {LINKS.map((link) => (
           <li key={link.id}>
             <LinkCard link={link} initialCount={counts[link.id] ?? 0} />

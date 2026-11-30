@@ -17,13 +17,13 @@ export default function LinkCard({ link, initialCount }: { link: LinkItem; initi
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleClick}
-      className="flex min-h-16 items-center gap-3 rounded-2xl border-2 border-green-300 bg-white px-4 py-3 transition active:scale-[0.98] active:border-green-700 sm:hover:border-green-700 dark:border-green-800 dark:bg-green-900 dark:sm:hover:border-green-400 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green-700"
+      className="flex min-h-[72px] items-center gap-4 rounded-3xl border border-white/70 bg-white/45 px-5 py-4 shadow-[0_8px_30px_-12px_rgba(154,88,48,0.25)] backdrop-blur-xl transition duration-300 ease-out active:scale-[0.99] sm:hover:-translate-y-0.5 sm:hover:bg-white/65 sm:hover:shadow-[0_14px_36px_-14px_rgba(154,88,48,0.35)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-400 dark:border-white/10 dark:bg-white/5 dark:shadow-black/30 dark:sm:hover:bg-white/10"
     >
       <span className="min-w-0 flex-1">
-        <b className="block font-normal">{link.title}</b>
-        <span className="block truncate text-sm text-green-800/70 dark:text-green-200/70">{link.description}</span>
+        <b className="block font-semibold">{link.title}</b>
+        <span className="mt-0.5 block truncate text-sm text-stone-500 dark:text-stone-400">{link.description}</span>
       </span>
-      <span className="rounded-full bg-green-100 px-3 py-1 text-sm text-green-800 dark:bg-green-800 dark:text-green-100" aria-label="클릭 수">
+      <span className="rounded-full bg-white/60 px-2.5 py-1 text-xs font-medium tabular-nums text-stone-500 dark:bg-white/10 dark:text-stone-300" aria-label="클릭 수">
         {count}회
       </span>
     </a>

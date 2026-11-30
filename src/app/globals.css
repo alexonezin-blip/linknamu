@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
-body {
-  font-family: "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo",
+    "Malgun Gothic", sans-serif;
 }
